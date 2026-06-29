@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/289
+seq: 289
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 十分為隅差
+  hash: sha256:16758092825d3ec8834bfa529f7df4cf5b8f476e364f14a9fe3c367681564a59
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:a13001ee1bc8e0c032ac956f317832fbaf84a6dc621d15fcfc2e0aacd919fcfd

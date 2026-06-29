@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/310
+seq: 310
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:985860868cfacc967bae8f2953475925fc4c7ad3d5088d24bab0b381e65b3c4f

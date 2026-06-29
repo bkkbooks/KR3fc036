@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/218
+seq: 218
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 併高四十八尺長四十七尺共九十五尺以濶四十二尺乘之得三千九百九十尺代兩維乘又以長乘高得二千二百五十六尺併得六千二百四十六尺又以長濶高併之得一百三十七尺又加一尺共六千三百八十四為命分命為六千三百八十四之六千二百四十八即竒數計開濶四十二尺有竒長四十七尺有竒高四十八尺有竒厯算全書卷三十三
+  hash: sha256:5a67e238bd3f0c435c4f75d2520286b0e983484d0f0c35c8b00d71081c3b6e88
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:729999ee4d5e2090059cf509ba0c045d9fa321c214bbebef641ad5abd60dcb71

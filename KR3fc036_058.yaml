@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/58
+seq: 58
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如圖列實簡籌第九行是二二五商作九第九行故減實二百二十五尺餘一十五不盡以法命之命為九步又二十五分步之一十五約為五之三約分法見後若用第二命分法再列餘實加位商之以得其分秒如後餘實下加一圈則一十五尺通為一百五十分可再商矣簡等第六行是一五商六分除餘實恰盡命分九步六分即十分步之六命分第二法與法多于實除法同故皆曰除分秒也若餘實為一十六尺則又不盡一尺法當於不盡一之下再加一圈為一使此一尺化為一百分而
+  hash: sha256:9c16e5136ff66abafc09cfff4365c57710ce7c484e11f5db4efcd1c5af4fed06
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:c0ea551b79c52978b8a1bbfb2282d42d4a36a2109c8218bc1646c6951df4b645

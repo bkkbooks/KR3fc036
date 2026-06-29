@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/261
+seq: 261
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 積商四十尺以長廉法與四行之平方一六相乘得二四為長廉積加入共積得三二四六四減積三十億二千四百六萬四千尺次以商數五千四十自乘得二千五百四十萬一千六百尺而三之得七千六百二十萬四千八百尺為平廉法列立方籌上為平隅共法別以商數五千四十尺三而進位得一萬五千一百二十尺為長廉法列立方籌下乃截第四㸃六一六六五九二為四商之實視共法籌第八行六九六三八九一二小于實
+  hash: sha256:4429f078ad4d16ed6f7fc4e0bc292cf7f4ff391f02a7480f09218ee1014a39c9
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:fefa1561f69208b51cb3383a571cf9a1e0de2e1ffb345ade4cf71b6d07d0d3e1

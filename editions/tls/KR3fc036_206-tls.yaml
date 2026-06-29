@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/206
+seq: 206
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 百八十尺為縱方積合計之共二千八十尺大于實不及減商一十故用常法書于㸃之上一位改商九尺得七百二十九尺為立方積十𠮓為單則上一㸃不用用第二㸃故商九書于第二㸃之上兩位用超進法也次以初商九尺自乘八十一乘縱亷亦得七百二十九尺為縱亷積次以初商九尺乘縱方得一百六十二尺為縱方積併三積共一千六百二十尺除實盡乃以商數命為濶各加縱為長為高計開濶九尺長一十五尺高一十二尺假如有長立方積六萬四千尺但云長多濶五尺高又多長一尺先以長多五尺高多六尺併之得十十為縱亷又以五尺六尺相乘三十為縱方解曰長多濶五尺高又多長一尺是高多濶六尺也
+  hash: sha256:f61dfd6cc4fa4882aa4a109f21834d0fc98639cf5def5040b4fe506e90bf50cc
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:f69c97d699740d2f7366fbddb6edbd51f9be68ce3567c59c99cc4c285a899a5a

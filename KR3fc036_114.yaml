@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/114
+seq: 114
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 數再以立方數乘之有不盡者加入不盡之數即得原實假如有積一千三百三十一立方開之列位作㸃從單位起視首位有㸃以一千為初商之實乃視立方籌有一其立方一于是商一十有二㸃故商十減去立方積一千餘三百三十一初商十者有次商也以最上㸃為主商一數者書于㸃之上一位常法也次以初商一十而三之得三十為亷法又以初商一十自乘而三之得三百為方法用第三視籌第一行積數三與餘實同次商一於初商一十之下減積首位是故進位書于一十之下以暗對其
+  hash: sha256:2f6d51a4a45d0dceb5a7db122245778296ffddd8540df416be198adcc900f4a0
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:856b6f3a65830914ecb2a8f0256065755b568de39fbe419d8ac0842af41eca5f

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/46
+seq: 46
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 二千一百八十七再商之簡籌第一行是二一八七正合餘實再商一除實恰盡次商一進位書暗對所減位定位訣從原實尋法首位千逆轉上一位得單分則餘位皆定按籌算原書于定位頗略又其為法原實横而商數縱各居其方不相依附定位頗難故雖厯書間有訛位今特詳之而兩兩直書于定位尤易亦足見余之非好為異也
+  hash: sha256:dd149cecdb471990c82698020cdf7aaf0081181c6d8189445cd45bee5eecfb22
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:893220710556e33c3cfd95a56fc06b9bfce6fab96e0af72f38d741b7a9bb414c

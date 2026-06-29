@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/247
+seq: 247
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 次合商數七百五十倍之得一千五百尺應用第一第五空位三籌加于平方籌上為三商法以第三㸃上一千尺為三商實而實小于法不能成一尺乃于商數未作一圈以為三商其不盡之數以法命之凡亷隅共法籌第一行數即命分也蓋能滿此數即成一單數矣凡開得平方七百五十尺又一千五百一之一千約為三之二弱立方法曰如前列實隔兩位作㸃以求初商既得初商即以初商數自乘而三之為平亷法即方法以平亷法用籌列于立方籌之上借立方籌為隅法也為平亷小隅共法別以初商數三之而進一位為長亷法即亷法以長亷法用籌列于立方籌之下法于長亷數下加一空籌以合進一位之數先以平隅共法即平亷小隅共法或省曰共法為次商之法即截取
+  hash: sha256:f20ff7f2dcb53cc5f1fc62b913b073eded9cdcb5c76fa7bb35cb8c94d8f0ab9e
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:60c383dcbe80f3b9a3f97ef7df1de69b626cf30fda49d2e8dcd2bb498130bf20

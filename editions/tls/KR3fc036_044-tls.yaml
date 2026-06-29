@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/44
+seq: 44
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 空亦補作圈又上一位是百知所得為八百年也知百知千萬矣定為一萬八百年
+  hash: sha256:4a01fa63a4c781f62c6ac59a514a61778ef563b0ddb3313b30b28567a12b2ccc
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:d9239ad60740a0909da2b27c6e1c5b7a9b7e66dfdb906badc6e0a8d396529012

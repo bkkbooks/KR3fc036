@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/299
+seq: 299
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 再乘之得一十六萬九千九百八十三億八千一百七十四萬四千一百二十八分
+  hash: sha256:7e0d05b7d3be41bb5aa24021199331d170e0dab7afafaceca3390c3c84c1db59
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:1ad5dcbfd395306bb17dc21196f1a6a165dc4efd4293349bfd4975d40c3c89d6

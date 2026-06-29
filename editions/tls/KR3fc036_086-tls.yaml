@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/86
+seq: 86
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三十之下減亷積六十餘四十所減是六首位空也故書于進位以對其今雖對于餘實以所減六十言之猶進位也列位之理明矣次以次商一為隅法減隅積一餘三十九不盡隅積盡單位所開已至單位而有不盡以法命之倍所商三十一又加隅一共六十三為命分命為平方三十一又六十三分之三十九此以上𣅜初商四以下列位之例𣅜以最上之一㸃為主而書其初商所得數于㸃之上一位乃常法也假如有積四千九十六平方開之列位作㸃視㸃在次位以四千百合商之乃視平方籌積數有三六小于四其方六也商作六十二㸃故初商十減方積三千六百餘四百九十六初商十故知有次商
+  hash: sha256:5aa2b87326f5abce7ae2fb62e7cd65ead118d56b385255fcbd3141988ebd9455
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:c5ea612cd6cd158c64d1d9027ed0e746ecbbcf78af0ec8ee17334aa3e1ab7404

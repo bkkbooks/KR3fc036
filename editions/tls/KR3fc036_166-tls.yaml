@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/166
+seq: 166
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如云長多濶若干濶又多高若干是也大約帶一縱者只有縱數而已帶兩縱者有縱亷又有縱方故其術不同
+  hash: sha256:64a30b9173f3c36015eecb55df1d749f02ecba906389d0f09a71e432664decc3
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:9624783baf87dc57adbdfb9e23cceccf4fe3f6f04996788f944e7f4a6a0f9e54

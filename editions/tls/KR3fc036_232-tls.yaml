@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/232
+seq: 232
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 視籌第九行是七二八一小于實商九十尺減積七十二萬八千一百次合初商次商三商共四九倍之得八一八為廉法
+  hash: sha256:f3dde9f7225d77602189051fae47c620c6e0e88d4a0b12fd94b4127af9d0c4d8
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:ff4eb27c88c04149a3a2d94c3667100c8fc7beaadde99fe4e00bc102a128ab4f

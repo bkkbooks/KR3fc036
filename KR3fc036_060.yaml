@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/60
+seq: 60
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 再除之得四𨤲共九步六分四𨤲即百分步之六十四約分法約分者約其繁以從簡也法曰母數子數平列相減而得其紐數即以紐數為法轉除兩原數而得其可約之分凡約分相減不拘左右但以少減多如左少右多則以左減右左多右少則以右減左若減之後或多者𠮓而少則轉減之必減至左右相同無可減而止即紐數也若一減之即得紐數則不必轉減解曰紐數者互相減之餘數相等者也以此除兩數則皆可分乃兩數之樞紐若相減至盡而無紐數者則不可約假如母數二十五子數一十五約之若干畣曰五之三一先以十五復以一十五二五減二十五一轉減十五一
+  hash: sha256:7744bac73d6df9b89af1a5d21961c8f79249468713ddd7064a223abac7e8e2ae
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:a70d06c4aa4b344818bfe6e08ff9aacb81b8042bc0029787d065e102d65d83f9

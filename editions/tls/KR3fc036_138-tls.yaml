@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/138
+seq: 138
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 命分例假如有立方八百一十尺問立方每面各若干列位作㸃㸃在第三位以八百一十尺為初商之實視立方籌有小于實者為七二九其立方九商九尺減積七百二十九尺餘八十一尺此商數已至單尺而有不盡當以法命之法以商數九自乘八十一而三之得二百四十三如平亷又置商數九而三之得二十七如長亷加小隅一共二百七十一為命分命為立方每面九尺又二百七十一分尺之八十一此商得單數而有不盡以法命之例也又如有立方積一億二千五百七十五萬尺問立方若干列位作㸃
+  hash: sha256:3a37b8590de9b4b75e3ae2962ca30ff70190a917a8ce5fd78c123112083a5fbd
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:aa00072dc7ac8da5ca6db7aaf5d584ad12b9eddd99dc2995e91c98a655a09130

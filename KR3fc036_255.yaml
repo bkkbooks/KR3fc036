@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/255
+seq: 255
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 尺次截取第二㸃上五八五九為次商實以初商一百尺自乘得一萬尺而三因之得三萬尺為平廉法用第三籌列立方籌上為平廉小隅共法別以初商一百尺三而進位得三百十尺為長廉法列立方籌下視平隅共法籌第九行是三四二九小于實商九十尺次以第九行平方八一乘長廉三得二四三以加
+  hash: sha256:9f385cd3c0be6e4d1a2c15d5f49d27cff477b42946e11151813b781b76c57de7
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:6393a3c0efe30c7777d4833f0d0f4f483078268afe07b95aa2729ed986b9b7a2

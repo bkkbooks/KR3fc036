@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/198
+seq: 198
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 等如其方而厚如小縱縱方形之兩頭高如大縱厚如小縱其長也則如立方大縱小縱以輔立方之兩面而縱方補其闕合為一長立方如圖初商有立方有大縱廉小縱廉縱方各一共四只圖其二餘為平廉所掩也次商平廉三內帶小縱者一帶大縱者一在初商大縱立方之背面帶兩縱者一長廉三內帶小縱者一帶大縱者一小隅一共七
+  hash: sha256:7b548f28dd5c4cda6b63cd19a59365e00b4a53ebf1f147f66cee0dd9328f76d5
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:cc68bd28a136fbd37ac237082a04f271b2568d914c9c93bfcc1aeda060fe2cf1

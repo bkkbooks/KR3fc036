@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/9
+seq: 9
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 作籌之理凡籌每行以曲線界之成兩位其下為本位上為進位假如本位一兩則進位為十兩凡列兩籌則行內成三位下之進位與上之本位兩半圓合成一位故也列三籌則成四位列四籌則成五位五籌以上皆倣此凡籌有明數有暗數明數者籌面所有之數是也暗數者行數也假如第一行即為一數第二行即為二數凡籌與行數相因而成積數假如第二籌之第四行即為八數第九籌之第八行即為七二數籌算之資凡用籌算當先知併減二法今各具一則併法併者合也合衆散數為一總數也又謂之垜積其法先列散數自上而下對位列之千對千百對百十對十單對單以類相附
+  hash: sha256:8daf19ca800b850124864531ee0663d7a44d8f6ed2629a93c25ea7ad5c2aecc8
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:ee22b27de7ab8bc1464ea8e6b69cdb55c536c99fc66e3396e45de930c044d31d

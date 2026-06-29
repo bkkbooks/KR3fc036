@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/164
+seq: 164
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 開帶縱立方法籌算五勿菴氏曰泰西家説勾股開方甚詳然未有帶縱之術同文算指取中算補之其論帶縱平方有十一種而于立方帶縱終缺然也程汝思統宗所載又𣅜兩縱之相同者惟難題堆垜還原有二例祇一可用其一强合而已非立術本意又不附少廣而雜見于均輸雖有善學何從而辨之兹因籌算稍以鄙意完其缺義取曉暢不厭煩複使得其意者可施之他率不窮云爾凡立方帶縱有三一只帶一縱如云長多方若干或高多方若干是也深即同高一帶兩縱而縱數相同如云長不及方若干高不及方若干是也此方多數為縱一帶兩縱而縱數又不相同
+  hash: sha256:9edb8b250a84e53f20a5409a7360c08719eb300110c3ce45a69df16a5ed239f4
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:6a2e0aacce2082e91092289be4e34c4f587b1dbd0a12beae42be8c7e16ef63fa

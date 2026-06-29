@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/49
+seq: 49
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 定位訣從原實中尋法首單位逆轉上一位得單粒定所得為三萬五千五百六十粒命為大珠每錢所換小珠之數五園問曰法是錢數實是粒數不𩔖也何定位亦如是準乎勿菴曰此定位之法所以的確不易也且錢與粒不𩔖子疑之固矣抑知單與單之為一𩔖乎葢所問是每錢若干故錢數為單位若問每分若干則法首錢數為十位得為三千五百五十六矣故定位須詳問意乃要訣也
+  hash: sha256:b711ff3a947ab2bd89ebdb8104c7b7e09477246728a3f3e0a63371e1ced2c3ec
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:35e861895dc8f31113ae23324c179cea94a970d301e247de1d886a0f66a73ef4

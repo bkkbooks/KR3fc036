@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/245
+seq: 245
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 列位作㸃如圖㸃在次位以五十六萬為初商實視平方第七行是四九小于實商七百尺除實四十九萬次倍初商七百得一千四百用第一第四兩籌列平方籌上為次商法以第二㸃上七三五為次商實合視第五行是七二五小于實商五十尺減去餘積七萬二千五百尺
+  hash: sha256:73c6c9eeca2e743bdb412604834b8a0d77c2b642f96316f0192a27413e2f4804
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:ad5363706209fc5a3afcf17362d0a05da9c7e9756b8cb7e82ba74117fa9b5913

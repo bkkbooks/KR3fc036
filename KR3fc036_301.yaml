@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/301
+seq: 301
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 乃以不盡之積一十六億一千八百二十五萬五千八百七十二分加入再乘積共得一十七萬億以一萬億為一步之法以一步為萬分橫一萬直一萬商一萬共一萬億除之得一十七步合原數若依命分法則還原不合如前所設立方積一十七步開得立方每面二步除積九步餘九步法當以立方二步自乘得四步而三之得十二步為平亷又以立方二步三之得六步為長亷又加一步為隅共一十九步為命分命為立方二步又十九分步之九意若曰餘積若滿十九步則加商一步矣今只有九步是以十九分為一步而今僅得九分也然還原則有不合以算明之
+  hash: sha256:570e2cde6ef305e6e887f08f6b315df50d12ecb0df50042b65d096ef5dc56ccf
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:bb23c96e52d1cc82c4481c361055a8d56b536046f50bb02cfb870982b58b980d

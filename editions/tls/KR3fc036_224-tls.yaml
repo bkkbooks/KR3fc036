@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/224
+seq: 224
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三商實小有空位並同假如有平方積二千四百九十九萬九千九百九十九尺問每面若干列位作㸃如圖㸃在次位以二千四百萬為初商實視平方籌有小于二四者是一六其方四也商四千尺減積一千六百萬尺有四㸃故初商是千而有次商次以初商四千尺倍之得八千尺為亷法用第八籌列平方籌上為亷隅共法
+  hash: sha256:1375f5824ff561729f219d9f239e2f7058b91e35b17ff2fee82030bbc192f355
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:4cc95c0400860fe6ee68b846676bdb7a8bbce6b1abcc02d284e82bf00e565c45

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/25
+seq: 25
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又若田為一畝二分則所得為三合何也畝下有分故得數之三其尾又是勺下之分也此定位之精理須細審之
+  hash: sha256:c4d034f8af9f77756263c2d3e47e5eea55f26019dd205ba77bb9da2ec330a8e8
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:6dba61f64f3fab6df3d903a811ce4023df340130b474aaf9e0f35975ea68545b

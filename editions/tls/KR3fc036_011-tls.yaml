@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/11
+seq: 11
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 列訖併為一總數其法從最下小數起自下而上如畫卦之法數滿十者進位作暗馬而本位書其零恐混原數故以此别之便覆核也假如有米三千四百八十石又五千六十八石又二萬六千九百石合之共幾何如圖散數三宗依法併之為一總數得三萬五千四百四十八石減積法減者去也于總數内減去幾何則知其仍餘幾何也減與併正相反減而剰者謂之減餘其法以應減去之數列左以原有之總數列右而對
+  hash: sha256:7f204afcb714668220c8f359e412b24d15db7029d9631ed7483c9647dea1ce0d
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:e4a4b8ee2fcdde2fd42834ad942a70b927b15c78d93fd975a84d4f9df5489882

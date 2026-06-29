@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/22
+seq: 22
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 又法凡法尾空位者省不乘但于併數之後補作圈于其下以存其位尤為簡捷如上圖乘訖併得三因法尾有空又補作一圈是為三則知所得三萬定位法見前
+  hash: sha256:ab6878126cf255bc7972636534685e0083f93e8c2810242eb6f293526300cb81
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:83f1933e111a2b585a99ad401a5c782d33f52d2e57816e2b59f6ee383df90e2e

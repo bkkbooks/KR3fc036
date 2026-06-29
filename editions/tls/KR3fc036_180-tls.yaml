@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/180
+seq: 180
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 合視籌第二行積三三六六小于餘實次商二尺于初商九十之下所減首位是法宜進書也初商不攺而更超之何以居次商就以次商二尺乘平亷法得三十三萬六千六百尺為平亷積又以次商二尺自乘四尺用乘長亷法得四千二百八十尺為長亷積又以次商二尺自乘再乘得八尺為隅積併三積共三十四萬八百八十八尺除實盡乃以商數命為井方加縱為井深計開井方九十二尺深八百九十二尺此超進法攺而更超一位也
+  hash: sha256:e86ab332a9bcdb5feb3abd38b623a45423782ff64549a4c31f15b8e57e31a481
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:fff7dcc2427deade99f809e57570dce424ae1377f419f868764cee0055f1f428

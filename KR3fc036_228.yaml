@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/228
+seq: 228
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 以第四㸃上餘積九九八九九為四商之實合視籌第九行積八九九一小于實商九尺減餘實八萬九千九百一尺不盡九千九百九十八尺開方已得單尺而有不盡以法命之倍方根加一數得九千九百九十九為命分凡開得平方四千九百九十九尺又九千九百九十九之九千九百九十八右例可明四以上用常法之理蓋積所少者不過萬分之一不能成五數之方而其法迥異加空籌式
+  hash: sha256:ac9f6cb804dbc7bf4302e84d6a0f4f0bc8db07215cd0fea237f9d3f058385a9c
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:00e1aa95775946f0a08e266d78f5c6d8e8c5996bc9816e7dc16a614f06098a8f

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/28
+seq: 28
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 一四二四四四五七五共九位因實尾空位無零年故也用省乗法加一于末位下共十位而以尾命為分得一十四萬二千四百四十四日五十七刻五十分合問除法勿菴氏曰天地之道盈虚消息而已無有盈而不虚無有消而不息乗者息也盈也除者消也虚也二者相反而不能相無其數每相當不失毫𨤲如相報也邵子曰算法雖多乗除盡之矣故除法次之解曰除者分物之法也原作幾何今作幾分分之則成各得之數而除去原數也有歸除有商除珠算任用籌算則獨用商除為便以意商量用之故曰商除
+  hash: sha256:1d2b49969db4f2668ec42d9859bae804f949877a72c124e201cc0e82446b51c9
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:25ce4f3dc2ce0815ea88a69d21977b87daa158a83a71205b3d187f94504cc465

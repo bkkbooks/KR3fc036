@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/267
+seq: 267
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 視共法籌第三行是七二九二七小于實商三尺以長亷法與第三行平方九相乘得二四三為長亷積以加共積得七二九二四三二七除實盡凡開得立方每面九千三尺右加四空籌例
+  hash: sha256:3293801526a67e091f009de1966b06ccc4baa0c3c3443330b9e5f00dccfb4ca2
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:1bd7bd3abe9662db7e6b8b1ae0425769f2c284778347be48e5c2d9aa58d3fad2

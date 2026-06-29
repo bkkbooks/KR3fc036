@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/257
+seq: 257
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 共積得五百八十五萬九千為次商九十尺之積除實盡次商十宜有三商而除實已盡是方面無單數也凡開得立方每面一百九十尺假如有立方積一千二百八十六億三千四百六十七萬五百九十二尺問方若干列位作㸃如圖㸃在第三位以一千二百八十億為初商實視立方籌内有小于一二八是一二五其方五也商五千尺四㸃故初商千減積一千二百五十億次截取第二㸃上三六三四為次商實以初商五千自乘得二千五百萬而三之得七千五百萬為平廉法用七五兩籌列立方籌上為平廉小
+  hash: sha256:d7b784ae4002d3e73531f97b15ed6eecb76fc82fae898f08219a7d07615f7d1f
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:f0aabfd32a289c149d02ce8a26d82820285e9914e41dce63c6e6738f647b4e8e

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/142
+seq: 142
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 厯算全書卷三十二宣城梅文𪔂撰籌算四之五開帶縱平方法勿菴氏曰算有九極于勾股勾股出于圓方故少廣旁要相資為用也然開平方以御勾股而縱法以御和較古有益積減積翻積諸術參伍錯綜盡神通𠮓要之𣅜帶縱一法而已平方者長濶相等如碁局也平方帶縱者直田也長多于濶之數謂之縱縱之濶如平方之數其長則如縱之數縱與方相乘得縱積以加方積成一直田形積也平方與方縱兩形初商之積也兩亷一隅一亷縱者次商之積也亷有二故倍之亷之縱只一故不倍也
+  hash: sha256:a5a99bdad3e8d7707554af4ede47d1c7b82b6b1b7f0dc36671de24182bab2f17
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:2166c1884b6e89bafb0921a9049792258172427118e037053a52db1d0f6e8111

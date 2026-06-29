@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/98
+seq: 98
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如圖方形者長濶髙𣅜如初商之數方形只一如圖平亷形者長濶相同𣅜如初商數其厚則如次商數平亷形凡三以輔于方形之三面長亷者長如初商數其兩頭髙與濶等𣅜如次商數長亷形亦三以補三平亷之隙小隅者長濶髙𣅜等𣅜如次商數其形只一以補三長亷之隙商三位圖如後圖一方三平亷三長亷一小隅除實仍不盡則更商又得次平廉次長廉各三次小隅一合之共十五形凑成一大立方形次平亷之長濶相等𣅜如初商并次商之數厚如三商數其形三以
+  hash: sha256:c7d38daf1d654bcb4ee51931a4c7ba13a7f8bf938f40e9e47c8d7342a900cc71
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:d5f62f1e470138790db7da444f0be0609fb95a0e0b74b3811ae42304e2625b56

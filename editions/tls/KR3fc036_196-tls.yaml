@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/196
+seq: 196
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 萬二百五十一矣亦有高與長同而濶不及數者準此求之但以初商命為濶而加縱為高與長帶兩縱縱數不相同圖二此長多于濶而高又多于長也是為兩縱而又不相同凡為大縱亷小縱亷各一縱方一并立方形而四立方形長濶高相等大縱亷横直等如其方而高如大縱小縱亷高濶
+  hash: sha256:c3220b736a1559da0283c13ea055104bf5d580cbd890cc4cba00cb445608d8c0
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:35a23b8df75be1e2d5da7cabedb460e643295f505320f73f72eba748735c2e30

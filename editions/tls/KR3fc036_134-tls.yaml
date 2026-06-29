@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/134
+seq: 134
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 乃視立方籌積有五一二小于五三一其方八也商八十二㸃商十減立方積五十一萬二千餘一萬九千四百四十一次以初商八十用三因之得二百四十為亷法又以八十自乘得六千四百三之得一萬九千二百為方法用第一第九第二三籌合視籌第一行是一九二小于實次商一于初商之下就以次商一乘方法為平亷積又以一自乘用乘亷法為長亷積又以一自乘再乘為隅積併三積共一萬九千四百四十一除實盡凡開得立方八十一假如有積九十七萬二百九十九立方開之列位作㸃視㸃在第三位以九十七萬為初商之實乃視立方籌有七二九小于九七其方九也商九
+  hash: sha256:5e1f0fe20fe74eef9de5cfdcb0d668588d6eb44fb36ca66bad68b220d9c05225
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:fc3a1c43e53d759416e6acc00cb794e2bd5dfe7d9fb4ecf6ecbb1a5e9a864351

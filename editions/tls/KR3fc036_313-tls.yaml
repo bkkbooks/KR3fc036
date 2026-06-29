@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/313
+seq: 313
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 亷每步虛數又以長亷法六步乘之得一萬二百六十分為長亷差合二差共一萬二千七百八十分以加通積共得一十一萬六千六百三分為實以命分一十九自乘再乘得六千八百五十九分為法以除實得一十七步合原積
+  hash: sha256:587e886deda7f9d7d366cfa4b81f7807584975e232dabc53d08f572955d51377
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:b7251c64c3e574a0608147910883598a99f7278d16737c7b0ec43d669d6990d4

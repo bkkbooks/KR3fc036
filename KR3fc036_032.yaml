@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/32
+seq: 32
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 定逆轉上一位命為單數如米則為單石錢則為單文之類既得單數則上而十百千萬下而分秒忽微皆定矣此為正法有法反多實反少者乃𠮓法也法從原實首位逆溯而上至法首位止又上一位命為單數此是虛位借之以求實數既得單數乃順下求之命所得為分秒之數十二分也故以七二為如圖先列三百六十度為實次簡兩籌行內有三六與實相同用減原實恰盡次查所簡係籌之第五行商作五又查所減第一位是三將商數五對三字書之
+  hash: sha256:21518887f2c833c73058b1cd3845a0e3d32490bee9da913f2db824dae4bc45c9
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:ea7c68774f53fa7d63df161464413f07adb3baf45dd7c8237f9a6d520ad83a72

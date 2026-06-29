@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/94
+seq: 94
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 次以末商八為隅法用減隅積六十四恰盡隅數是單故減隅積亦必盡于單位凡開得平方五千四十八以上𣅜商五以上進書例也常法中有初商得二或四者進法中有初商得七或九者並雜見開方分秒法并開方捷法中
+  hash: sha256:21c9493aabaad81c2221fab407361cab0569475bdb70afb61646152d96f4a7e8
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:e18d2850916a6736f405bc2e326bc1c890fd4bbb72610cec974ce463e87607c0

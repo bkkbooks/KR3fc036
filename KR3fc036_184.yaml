@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/184
+seq: 184
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 如圖初商有立方有縱廉二縱方一共四形今只圖其二餘為平廉所掩意會之可也此橫頭不及方也即前圖之眠體次商平廉三內帶一縱者二帶兩縱者一長廉三內帶縱者二小隅一共七平廉帶一縱者濶如初商加縱為長厚如次商其帶兩縱者高濶𣅜等𣅜如初商加縱之數厚如次啇長廉帶縱者長如初商加縱之數其兩頭橫直𣅜等𣅜如次商無縱長廉長如初商兩頭橫直等如次商小隅橫直高𣅜等𣅜如次商用法曰先以縱倍之為縱廉兩縱併也以縱自乘為縱方兩縱相乘此因兩縱數同故其法如此也若兩縱不同徑用乘法併法矣
+  hash: sha256:b7eb2be084539dfdb1d7eb7b0e19406325db08039ef9bc9054e4bc6f2a7709db
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:ba03cdaf700d90ef35077fbc1254a0052b93ff3438a20b2002a58fc9e3b70170

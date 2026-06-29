@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/324
+seq: 324
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 厯算全書卷三十三
+  hash: sha256:db8c66964239a7c28c7a3eeef089a486f74761925be809f4b8615c030d44739c
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:bd33ff16df386320ab9c9cdf54e26e66c61a794baa98781817ac66f9f4af6b6e

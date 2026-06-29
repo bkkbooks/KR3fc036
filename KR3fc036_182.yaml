@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/182
+seq: 182
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 帶兩縱縱數相同圖二此高不及方也方之橫與直俱多于高是為兩縱兩縱者縱廉二縱方一并立方而四立方形長濶高𣅜相等縱亷形高與濶相等如其方之數其厚也如所設縱之數縱方形兩頭等𣅜如縱數其高也如立方之數兩縱亷輔立方兩面而縱方補其隅合為一短立方形不及之數有在立方旁者觀後圖可互見其意
+  hash: sha256:49480c4b3b5bfdc5e6b4b6ab24166ca7af8fc0f5f3a28b72042c1f8f0cf868dd
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:175066663a79835a3205d2b17837648866ab16382f29f25a022dfe0c2ee70d77

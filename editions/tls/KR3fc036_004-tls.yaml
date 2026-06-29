@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/4
+seq: 4
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 横書也今直書故用横籌籌横則積數直其理一也亦有數便自上而下乃中土筆墨之宜便寫一也兩半圓合一位便查數二也商數與實平行便定位三也
+  hash: sha256:badfd6acdda1c90aca91e5a9f761d5b4a537a2084cd4c35949b0ebdbfa16502b
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:af856ccdf40049ce384edb70a436ca268d3cca7d89bfb8702ffd366739245b16

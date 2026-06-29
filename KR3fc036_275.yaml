@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/275
+seq: 275
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 依捷法以初商九步倍作一十八步為亷法列平方籌上為亷隅共法簡籌第四行七三六略小于餘實商四千分除實七億三千六百萬分餘一億六千四百萬分為第三商之實第三㸃也又依捷法以初商次商九步又十之四倍之得一十八步八為亷法列平方籌上為亷隅共法簡籌第八行一五一四略小于餘實商八除實一億五千一百四萬餘一千二百九十六萬分為第四次商之實第四㸃也又依捷法以三次所商共九步四八倍之得一十八步九六為亷法列平方籌上為亷隅共法簡籌第六行一一三七九六略小于實商六除實一千一百三十七萬九千六百分餘一百五十八萬四百
+  hash: sha256:867eec5d741be4038c3c9c54c09c0280a7a60389b5f32ce2e8c38bcf0174c596
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:497c4f9c7dfaaae54adb768bf959dbf182e656a318465f0edcaae1264181f6c6

@@ -1,0 +1,16 @@
+canonical_identifier: bkk:krp/KR3fc036/tls/v1/juan/66
+seq: 66
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 法除之得兩亷又以次商為隅法自乘得隅隅者以補兩廉之空合一方兩亷一隅成一正方形如圖一方兩廉一隅除積仍不盡則合初商次商倍之為廉法除之以得次兩廉又以三商為隅法自乘得隅合一方四廉兩隅成一正方形商四次以上倣此加之解曰上兩位者自乘之積也假如方一十則其積一百方二十則其積四百以至方九十則其積八千一百也下一位者方根也假如積一百則其根一十積四百則其根二十乃至積八千一百則其根九十也平方籌式列左
+  hash: sha256:068e678d007b23f2c5414d38216d9f06b4bb923754ec80c967a23bae80597644
+metadata:
+  title: 籌算
+  edition:
+    short: tls
+  source:
+    repository: tls-texts
+    path: data/tls/KR3fc036.xml
+hash: sha256:5537bb176edc12fcd13e4061947211bbc14004fd18f51587c12fa9c09a1d065d
