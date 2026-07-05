@@ -5,7 +5,6 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc036_tls_001-p8.s1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup5, _xml_error: duplicate-id, _xml_original_id: KX_1}
-  - {type: substitution, offset: 13, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
   - {type: 'tls:seg', offset: 19, content: '', id: KR3fc036_tls_001-p8.s2}
   - {type: line-break, offset: 19, content: '', id: KX_2_dup7, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: punctuation, offset: 19, content: ○, id: KR3fc036_tls_015-bkkpn1}
@@ -15,17 +14,12 @@ markers:
   - {type: punctuation, offset: 26, content: ○, id: KR3fc036_tls_015-bkkpn5}
   - {type: 'tls:seg', offset: 27, content: '', id: KR3fc036_tls_001-p8.s3}
   - {type: line-break, offset: 27, content: '', id: KX_3_dup7, _xml_error: duplicate-id, _xml_original_id: KX_3}
-  - {type: substitution, offset: 30, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
-  - {type: substitution, offset: 33, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
   - {type: 'tls:seg', offset: 43, content: '', id: KR3fc036_tls_001-p8.s4}
   - {type: line-break, offset: 43, content: '', id: KX_4_dup7, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 47, content: '', id: KR3fc036_tls_001-p8.s5}
   - {type: line-break, offset: 47, content: '', id: KX_5_dup6, _xml_error: duplicate-id, _xml_original_id: KX_5}
-  - {type: substitution, offset: 51, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
-  - {type: substitution, offset: 53, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
   - {type: 'tls:seg', offset: 68, content: '', id: KR3fc036_tls_001-p8.s6}
   - {type: line-break, offset: 68, content: '', id: KX_6_dup6, _xml_error: duplicate-id, _xml_original_id: KX_6}
-  - {type: substitution, offset: 72, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
   - {type: 'tls:seg', offset: 80, content: '', id: KR3fc036_tls_001-p8.s7}
   - {type: line-break, offset: 80, content: '', id: KX_7_dup6, _xml_error: duplicate-id, _xml_original_id: KX_7}
   - {type: 'tls:seg', offset: 101, content: '', id: KR3fc036_tls_001-p8.s8}
@@ -34,8 +28,7 @@ markers:
   - {type: line-break, offset: 121, content: '', id: KX_10_dup6, _xml_error: duplicate-id, _xml_original_id: KX_10}
   - {type: 'tls:seg', offset: 122, content: '', id: KR3fc036_tls_001-p8.s11}
   - {type: line-break, offset: 122, content: '', id: KX_11_dup6, _xml_error: duplicate-id, _xml_original_id: KX_11}
-  - {type: substitution, offset: 130, original: 乗, replacement: 乘, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-0938}}
   - {type: 'tls:seg', offset: 143, content: '', id: KR3fc036_tls_001-p8.s12}
   - {type: line-break, offset: 143, content: '', id: KX_12_dup5, _xml_error: duplicate-id, _xml_original_id: KX_12}
   back: []
-hash: sha256:6d81ecf8327c42c19cbf69f7b8ef13cf355992d6c1d794e2984ae7a3549eebf0
+hash: sha256:fccd9c19ac483c96de30afc5aebfa69dbd42560ae6f2b53d7a8c91c0894035ae

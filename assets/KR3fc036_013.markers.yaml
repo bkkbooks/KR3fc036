@@ -15,7 +15,6 @@ markers:
   - {type: line-break, offset: 54, content: '', id: KX_5_dup5, _xml_error: duplicate-id, _xml_original_id: KX_5}
   - {type: 'tls:seg', offset: 74, content: '', id: KR3fc036_tls_001-p7.s6}
   - {type: line-break, offset: 74, content: '', id: KX_6_dup5, _xml_error: duplicate-id, _xml_original_id: KX_6}
-  - {type: substitution, offset: 75, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
   - {type: 'tls:seg', offset: 83, content: '', id: KR3fc036_tls_001-p7.s7}
   - {type: line-break, offset: 83, content: '', id: KX_7_dup5, _xml_error: duplicate-id, _xml_original_id: KX_7}
   - {type: 'tls:seg', offset: 104, content: '', id: KR3fc036_tls_001-p7.s8}
@@ -32,7 +31,6 @@ markers:
   - {type: line-break, offset: 125, content: '', id: KX_13_dup4, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg', offset: 131, content: '', id: KR3fc036_tls_001-p7.s14}
   - {type: line-break, offset: 131, content: '', id: KX_14_dup5, _xml_error: duplicate-id, _xml_original_id: KX_14}
-  - {type: substitution, offset: 138, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
   - {type: 'tls:seg', offset: 151, content: '', id: KR3fc036_tls_001-p7.s15}
   - {type: line-break, offset: 151, content: '', id: KX_15_dup4, _xml_error: duplicate-id, _xml_original_id: KX_15}
   - {type: 'tls:seg', offset: 170, content: '', id: KR3fc036_tls_001-p7.s16}
@@ -41,4 +39,4 @@ markers:
   - {type: line-break, offset: 180, content: '', id: KX_17_dup4, _xml_error: duplicate-id, _xml_original_id: KX_17}
   - {type: punctuation, offset: 197, content: ○, id: KR3fc036_tls_013-bkkpn5}
   back: []
-hash: sha256:b138a37e63598e95bb5fc205d9dff18d2fd413477c054e7b4e4d1e8e1f924f82
+hash: sha256:3ef12adb14f52563cf248afb67238bf994f2fb5a4eeb4dc2e9a43055a5b51da2

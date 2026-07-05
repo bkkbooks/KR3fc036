@@ -7,7 +7,6 @@ markers:
   - {type: line-break, offset: 0, content: '', id: KX_2_dup3, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg', offset: 7, content: '', id: KR3fc036_tls_001-p3.s3}
   - {type: line-break, offset: 7, content: '', id: KX_3_dup3, _xml_error: duplicate-id, _xml_original_id: KX_3}
-  - {type: substitution, offset: 11, original: 𪔂, replacement: 鼎, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3366}}
   - {type: 'tls:seg', offset: 13, content: '', id: KR3fc036_tls_001-p3.s4}
   - {type: line-break, offset: 13, content: '', id: KX_4_dup3, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: 'tls:seg', offset: 16, content: '', id: KR3fc036_tls_001-p3.s5}
@@ -22,8 +21,6 @@ markers:
   - {type: line-break, offset: 63, content: '', id: KX_10_dup2, _xml_error: duplicate-id, _xml_original_id: KX_10}
   - {type: 'tls:seg', offset: 84, content: '', id: KR3fc036_tls_001-p3.s11}
   - {type: line-break, offset: 84, content: '', id: KX_11_dup2, _xml_error: duplicate-id, _xml_original_id: KX_11}
-  - {type: substitution, offset: 101, original: 𩔖, replacement: 類, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3345}}
-  - {type: substitution, offset: 102, original: 𩔖, replacement: 類, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-3345}}
   - {type: 'tls:seg', offset: 104, content: '', id: KR3fc036_tls_001-p3.s12}
   - {type: line-break, offset: 104, content: '', id: KX_12_dup2, _xml_error: duplicate-id, _xml_original_id: KX_12}
   - {type: 'tls:seg', offset: 123, content: '', id: KR3fc036_tls_001-p3.s13}
@@ -31,4 +28,4 @@ markers:
   - {type: 'tls:seg', offset: 136, content: '', id: KR3fc036_tls_001-p3.s14}
   - {type: line-break, offset: 136, content: '', id: KX_14_dup2, _xml_error: duplicate-id, _xml_original_id: KX_14}
   back: []
-hash: sha256:bee5fd5a3ecac9e5568bc3bb7b4a99f4b2cc9cd850cb8aa692ae7360fd9be530
+hash: sha256:bd1d264014f804dc1489467424c47c63449d4e983fe2db970c0cfc324d1a15db

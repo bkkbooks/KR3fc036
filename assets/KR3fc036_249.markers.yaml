@@ -9,7 +9,6 @@ markers:
   - {type: line-break, offset: 20, content: '', id: KX_2_dup110, _xml_error: duplicate-id, _xml_original_id: KX_2}
   - {type: 'tls:seg-start', offset: 21, content: '', id: KR3fc036_tls_001-p123.s2.2, seg_type: comm, member_ids: [KR3fc036_tls_001-p123.s2.2]}
   - {type: 'tls:seg', offset: 21, content: '', id: KR3fc036_tls_001-p123.s2.2}
-  - {type: substitution, offset: 25, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
   - {type: line-break, offset: 34, content: '', id: KR3fc036_tls_249-bkklb1}
   - {type: 'tls:seg-end', offset: 46, content: '', id: KR3fc036_tls_001-p123.s2.2_end, seg_type: comm}
   - {type: 'tls:seg', offset: 46, content: '', id: KR3fc036_tls_001-p123.s2.3}
@@ -25,7 +24,6 @@ markers:
   - {type: line-break, offset: 78, content: '', id: KR3fc036_tls_249-bkklb3}
   - {type: 'tls:seg', offset: 84, content: '', id: KR3fc036_tls_001-p123.s4.1}
   - {type: line-break, offset: 84, content: '', id: KX_4_dup105, _xml_error: duplicate-id, _xml_original_id: KX_4}
-  - {type: substitution, offset: 85, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e', entry: vf-4477}}
   - {type: line-break, offset: 87, content: '', id: KR3fc036_tls_249-bkklb4}
   - {type: 'tls:seg-end', offset: 90, content: '', id: KR3fc036_tls_001-p123.s4.1_end, seg_type: comm}
   - {type: 'tls:seg', offset: 90, content: '', id: KR3fc036_tls_001-p123.s4.2}
@@ -68,4 +66,4 @@ markers:
   - {type: 'tls:seg', offset: 289, content: '', id: KR3fc036_tls_001-p123.s17}
   - {type: line-break, offset: 289, content: '', id: KX_17_dup101, _xml_error: duplicate-id, _xml_original_id: KX_17}
   back: []
-hash: sha256:218ae8e9890a90b314cd5ad9d547c8a3511c1e7a158052eb62f12883bd9d1a87
+hash: sha256:dd6820ad5ed6dd33da05dfcc367028452230d7b42fa4f05887371190b9967d2a

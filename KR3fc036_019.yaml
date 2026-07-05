@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 假如實是二則取第二行數凡列乘數皆自下而上如畫卦凡實有幾位挨次乘之但次乘之數必髙于前所列之數一位假如先乘者是單次乘者必是十故進位列之乘訖乃以併法併之合問
-  hash: sha256:06c6e97129c237b03444b52d245aaa33b9bf311ae7d172012b167ef6bdf5fea0
+  text: 假如實是二則取第二行數凡列乗數皆自下而上如畫卦凡實有幾位挨次乗之但次乗之數必髙于前所列之數一位假如先乗者是單次乗者必是十故進位列之乗訖乃以併法併之合問
+  hash: sha256:09b576d6718dd68dc7794ec9c4eac756fb9b74a34432775a3be2854e84ab258a
 metadata:
   title: 籌算
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc036.xml
-hash: sha256:9ac9ee369c069a9aca58ce23a5933c1678ac9e8dad1bb0ec2a53225cdcc28cf5
+hash: sha256:eccb8f7d4f5b171227632b392243f0aeae79020b03c4f220ef86454b337c2958
