@@ -25,6 +25,7 @@ markers:
   - {type: line-break, offset: 83, content: '', id: KX_11_dup85, _xml_error: duplicate-id, _xml_original_id: KX_11}
   - {type: 'tls:seg', offset: 84, content: '', id: KR3fc036_tls_001-p99.s12}
   - {type: line-break, offset: 84, content: '', id: KX_12_dup85, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: substitution, offset: 89, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
   - {type: 'tls:seg', offset: 94, content: '', id: KR3fc036_tls_001-p99.s13.1}
   - {type: line-break, offset: 94, content: '', id: KX_13_dup82, _xml_error: duplicate-id, _xml_original_id: KX_13}
   - {type: 'tls:seg-start', offset: 100, content: '', id: KR3fc036_tls_001-p99.s13.2, seg_type: comm, member_ids: [KR3fc036_tls_001-p99.s13.2, KR3fc036_tls_001-p99.s14.1]}
@@ -37,9 +38,10 @@ markers:
   - {type: 'tls:seg', offset: 110, content: '', id: KR3fc036_tls_001-p99.s14.2}
   - {type: 'tls:seg', offset: 115, content: '', id: KR3fc036_tls_001-p99.s15}
   - {type: line-break, offset: 115, content: '', id: KX_15_dup81, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: substitution, offset: 118, original: 内, replacement: 內, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20757}}
   - {type: 'tls:seg', offset: 125, content: '', id: KR3fc036_tls_001-p99.s16}
   - {type: line-break, offset: 125, content: '', id: KX_16_dup79, _xml_error: duplicate-id, _xml_original_id: KX_16}
   - {type: 'tls:seg', offset: 129, content: '', id: KR3fc036_tls_001-p99.s17}
   - {type: line-break, offset: 129, content: '', id: KX_17_dup79, _xml_error: duplicate-id, _xml_original_id: KX_17}
   back: []
-hash: sha256:1e83902e789eaec0e8dda7c72f9df0ea56c7fa272d6e9fc2eec874f02c63a2eb
+hash: sha256:df02fd03e97fc17b797553024bd262842653664066f8c40d189af080f316142e

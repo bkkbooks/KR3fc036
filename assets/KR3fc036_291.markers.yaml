@@ -36,13 +36,16 @@ markers:
   - {type: line-break, offset: 117, content: '', id: KX_14_dup120, _xml_error: duplicate-id, _xml_original_id: KX_14}
   - {type: 'tls:seg', offset: 128, content: '', id: KR3fc036_tls_001-p143.s15}
   - {type: line-break, offset: 128, content: '', id: KX_15_dup119, _xml_error: duplicate-id, _xml_original_id: KX_15}
+  - {type: substitution, offset: 139, original: 㸃, replacement: 點, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-6519}}
   - {type: 'tls:seg', offset: 149, content: '', id: KR3fc036_tls_001-p143.s16.1}
   - {type: line-break, offset: 149, content: '', id: KX_16_dup119, _xml_error: duplicate-id, _xml_original_id: KX_16}
+  - {type: substitution, offset: 151, original: 葢, replacement: 蓋, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-19539}}
   - {type: 'tls:seg-start', offset: 164, content: '', id: KR3fc036_tls_001-p143.s16.2, seg_type: comm, member_ids: [KR3fc036_tls_001-p143.s16.2]}
   - {type: 'tls:seg', offset: 164, content: '', id: KR3fc036_tls_001-p143.s16.2}
   - {type: line-break, offset: 169, content: '', id: KR3fc036_tls_291-bkklb5}
   - {type: 'tls:seg-end', offset: 173, content: '', id: KR3fc036_tls_001-p143.s16.2_end, seg_type: comm}
   - {type: 'tls:seg', offset: 173, content: '', id: KR3fc036_tls_001-p143.s17}
   - {type: line-break, offset: 173, content: '', id: KX_17_dup121, _xml_error: duplicate-id, _xml_original_id: KX_17}
+  - {type: substitution, offset: 182, original: 㸃, replacement: 點, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-6519}}
   back: []
-hash: sha256:53807b089229be7d52d64626a1e836e1b053d306d75cb4fec0b8e9a0e41fae8f
+hash: sha256:aa6ee446b05a4507ac7f453592a1ad0ab69ad927973dc814902a37875b386aca

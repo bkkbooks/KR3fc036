@@ -15,6 +15,7 @@ markers:
   - {type: 'tls:seg', offset: 61, content: '', id: KR3fc036_tls_001-p36.s4.1}
   - {type: line-break, offset: 61, content: '', id: KX_4_dup25, _xml_error: duplicate-id, _xml_original_id: KX_4}
   - {type: line-break, offset: 69, content: '', id: KR3fc036_tls_072-bkklb2}
+  - {type: substitution, offset: 72, original: 𣅜, replacement: 皆, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-3526}}
   - {type: 'tls:seg-end', offset: 76, content: '', id: KR3fc036_tls_001-p36.s4.1_end, seg_type: comm}
   - {type: 'tls:seg', offset: 76, content: '', id: KR3fc036_tls_001-p36.s4.2}
   - {type: 'tls:seg', offset: 87, content: '', id: KR3fc036_tls_001-p36.s5}
@@ -35,6 +36,7 @@ markers:
   - {type: line-break, offset: 184, content: '', id: KX_11_dup24, _xml_error: duplicate-id, _xml_original_id: KX_11}
   - {type: 'tls:seg', offset: 204, content: '', id: KR3fc036_tls_001-p36.s12.1}
   - {type: line-break, offset: 204, content: '', id: KX_12_dup24, _xml_error: duplicate-id, _xml_original_id: KX_12}
+  - {type: substitution, offset: 214, original: 廿, replacement: 草, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20144}}
   - {type: 'tls:seg-start', offset: 218, content: '', id: KR3fc036_tls_001-p36.s12.2, seg_type: comm, member_ids: [KR3fc036_tls_001-p36.s12.2, KR3fc036_tls_001-p36.s13.1]}
   - {type: 'tls:seg', offset: 218, content: '', id: KR3fc036_tls_001-p36.s12.2}
   - {type: line-break, offset: 224, content: '', id: KR3fc036_tls_072-bkklb4}
@@ -52,4 +54,4 @@ markers:
   - {type: 'tls:seg', offset: 296, content: '', id: KR3fc036_tls_001-p36.s17}
   - {type: line-break, offset: 296, content: '', id: KX_17_dup20, _xml_error: duplicate-id, _xml_original_id: KX_17}
   back: []
-hash: sha256:734a7918113bb93f820af586bc9645d217eb325af1b5d6bb7ed1e654a8736a74
+hash: sha256:718a1ff23c09539c24979122f948ac802dd408a56ee31b8069e344cf8ae93241

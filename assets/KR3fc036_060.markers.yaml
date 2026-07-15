@@ -5,8 +5,10 @@ markers:
   body:
   - {type: 'tls:seg', offset: 0, content: '', id: KR3fc036_tls_001-p30.s1.1}
   - {type: line-break, offset: 0, content: '', id: KX_1_dup19, _xml_error: duplicate-id, _xml_original_id: KX_1}
+  - {type: substitution, offset: 8, original: 歩, replacement: 步, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20787}}
   - {type: 'tls:seg-start', offset: 13, content: '', id: KR3fc036_tls_001-p30.s1.2, seg_type: comm, member_ids: [KR3fc036_tls_001-p30.s1.2]}
   - {type: 'tls:seg', offset: 13, content: '', id: KR3fc036_tls_001-p30.s1.2}
+  - {type: substitution, offset: 16, original: 歩, replacement: 步, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20787}}
   - {type: line-break, offset: 17, content: '', id: KR3fc036_tls_060-bkklb1}
   - {type: 'tls:seg-end', offset: 21, content: '', id: KR3fc036_tls_001-p30.s1.2_end, seg_type: comm}
   - {type: 'tls:seg', offset: 21, content: '', id: KR3fc036_tls_001-p30.s2}
@@ -21,6 +23,7 @@ markers:
   - {type: line-break, offset: 67, content: '', id: KX_6_dup16, _xml_error: duplicate-id, _xml_original_id: KX_6}
   - {type: 'tls:seg', offset: 88, content: '', id: KR3fc036_tls_001-p30.s7}
   - {type: line-break, offset: 88, content: '', id: KX_7_dup15, _xml_error: duplicate-id, _xml_original_id: KX_7}
+  - {type: substitution, offset: 107, original: 𠮓, replacement: 變, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-5155}}
   - {type: 'tls:seg', offset: 108, content: '', id: KR3fc036_tls_001-p30.s8}
   - {type: line-break, offset: 108, content: '', id: KX_8_dup13, _xml_error: duplicate-id, _xml_original_id: KX_8}
   - {type: 'tls:seg', offset: 128, content: '', id: KR3fc036_tls_001-p30.s10.1}
@@ -68,4 +71,4 @@ markers:
   - {type: 'tls:seg', offset: 229, content: '', id: KR3fc036_tls_001-p30.s17.5}
   - {type: punctuation, offset: 230, content: ○, id: KR3fc036_tls_060-bkkpn4}
   back: []
-hash: sha256:3ec3d8a13387dcf4023a1dd592933abe3a0367ff16668a5cf418e4a150a4a61d
+hash: sha256:46bb46cf5df3288522730cdb41250f3bac79266a157d54ef985d070e6767d5a9

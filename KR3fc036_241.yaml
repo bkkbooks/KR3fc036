@@ -4,8 +4,8 @@ front:
   text: ''
   hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 body:
-  text: 又假如積二千五百七萬四十九尺問方若干列位作㸃如圖㸃在次位以二千五百萬尺為初商實視平方籌有二五與實同其方五商五千尺減積二千五百萬尺次倍初商五千尺得一萬千尺用一籌空位籌為廉法凡商得五數則原帶有空位列平方籌上為次商法實多
-  hash: sha256:9b10f456acdb4fa895949ca9278db7596174ee6486175a050b2fdb935a5e2e3f
+  text: 又假如積二千五百七萬四十九尺問方若干列位作點如圖點在次位以二千五百萬尺為初商實視平方籌有二五與實同其方五商五千尺減積二千五百萬尺次倍初商五千尺得一萬千尺用一籌空位籌為廉法凡商得五數則原帶有空位列平方籌上為次商法實多
+  hash: sha256:fe958e5f406faf9c05b817b2cf6392e24713ac6ba563cc442dad12cefbdcbaac
 metadata:
   title: 籌算
   edition:
@@ -13,4 +13,4 @@ metadata:
   source:
     repository: tls-texts
     path: data/tls/KR3fc036.xml
-hash: sha256:a42747a0386304f51223d55cb0b5faa2013489e17803487d25fa3116e14b24d3
+hash: sha256:d34e2b5e5f7ff8ae3025bc0380b087891dbd97ba727bd0f0e341d4a23cee80f9
